@@ -1,0 +1,876 @@
+[
+  {
+    "id": "breakfast",
+    "title": "Bữa sáng",
+    "level": "Level 1 · Nhập môn",
+    "lines": [
+      "你想喝什么？",
+      "我想喝茶。",
+      "你要吃包子吗？",
+      "我要两个包子，谢谢。"
+    ],
+    "questions": [
+      {
+        "id": "breakfast-1",
+        "question": "Khách muốn uống gì?",
+        "answer": "Trà",
+        "options": [
+          "Trà",
+          "Cà phê",
+          "Nước cam"
+        ]
+      },
+      {
+        "id": "breakfast-2",
+        "question": "Khách gọi món gì?",
+        "answer": "Bánh bao",
+        "options": [
+          "Bánh bao",
+          "Mì",
+          "Sủi cảo"
+        ]
+      },
+      {
+        "id": "breakfast-3",
+        "question": "Khách gọi bao nhiêu cái?",
+        "answer": "Hai",
+        "options": [
+          "Hai",
+          "Ba",
+          "Một"
+        ]
+      }
+    ],
+    "topic": "Tổng hợp"
+  },
+  {
+    "id": "station",
+    "title": "Hẹn ở ga",
+    "level": "Level 2 · Cơ bản",
+    "lines": [
+      "我们明天几点见面？",
+      "上午九点吧。",
+      "在哪里见？",
+      "在火车站东门。记得带票。"
+    ],
+    "questions": [
+      {
+        "id": "station-1",
+        "question": "Hai người gặp nhau khi nào?",
+        "answer": "Chín giờ sáng mai",
+        "options": [
+          "Chín giờ sáng mai",
+          "Tám giờ tối nay",
+          "Mười giờ sáng mai"
+        ]
+      },
+      {
+        "id": "station-2",
+        "question": "Họ hẹn ở đâu?",
+        "answer": "Cửa đông ga tàu",
+        "options": [
+          "Cửa đông ga tàu",
+          "Cửa tây trường học",
+          "Sân bay"
+        ]
+      },
+      {
+        "id": "station-3",
+        "question": "Cần nhớ mang gì?",
+        "answer": "Vé",
+        "options": [
+          "Vé",
+          "Ô",
+          "Hộ chiếu"
+        ]
+      }
+    ],
+    "topic": "Tổng hợp"
+  },
+  {
+    "id": "delivery",
+    "title": "Nhận hàng",
+    "level": "Level 3 · Sơ trung cấp",
+    "lines": [
+      "您好，今天能送货吗？",
+      "下午三点可以到。",
+      "请送到二号仓库。",
+      "好的，到门口我给您打电话。"
+    ],
+    "questions": [
+      {
+        "id": "delivery-1",
+        "question": "Hàng đến lúc nào?",
+        "answer": "Ba giờ chiều",
+        "options": [
+          "Ba giờ chiều",
+          "Hai giờ sáng",
+          "Năm giờ chiều"
+        ]
+      },
+      {
+        "id": "delivery-2",
+        "question": "Hàng giao ở đâu?",
+        "answer": "Kho số hai",
+        "options": [
+          "Kho số hai",
+          "Kho số ba",
+          "Văn phòng"
+        ]
+      },
+      {
+        "id": "delivery-3",
+        "question": "Khi đến cửa người giao sẽ làm gì?",
+        "answer": "Gọi điện",
+        "options": [
+          "Gọi điện",
+          "Nhắn email",
+          "Chờ đến tối"
+        ]
+      }
+    ],
+    "topic": "Tổng hợp"
+  },
+  {
+    "id": "meeting",
+    "title": "Dời lịch họp",
+    "level": "Level 4 · Trung cấp",
+    "lines": [
+      "客户的航班晚点了，原定十点的会议怎么办？",
+      "改到下午两点吧，小会议室还空着。",
+      "那我通知销售部。",
+      "好，我负责给客户发邮件。"
+    ],
+    "questions": [
+      {
+        "id": "meeting-1",
+        "question": "Vì sao phải đổi lịch?",
+        "answer": "Chuyến bay đến muộn",
+        "options": [
+          "Chuyến bay đến muộn",
+          "Phòng họp hỏng",
+          "Khách bị ốm"
+        ]
+      },
+      {
+        "id": "meeting-2",
+        "question": "Cuộc họp mới bắt đầu lúc nào?",
+        "answer": "Hai giờ chiều",
+        "options": [
+          "Hai giờ chiều",
+          "Mười giờ sáng",
+          "Bốn giờ chiều"
+        ]
+      },
+      {
+        "id": "meeting-3",
+        "question": "Người nói thứ nhất sẽ thông báo cho ai?",
+        "answer": "Phòng kinh doanh",
+        "options": [
+          "Phòng kinh doanh",
+          "Khách hàng",
+          "Sân bay"
+        ]
+      }
+    ],
+    "topic": "Tổng hợp"
+  },
+  {
+    "id": "inspection",
+    "title": "Kiểm tra lô hàng",
+    "level": "Level 5 · Trung cao cấp",
+    "lines": [
+      "抽检时发现三台机器的电压不稳定。",
+      "先暂停发货，把这三台单独放好。",
+      "其余的要重新检测吗？",
+      "要，等工程师确认以后再安排运输。"
+    ],
+    "questions": [
+      {
+        "id": "inspection-1",
+        "question": "Phát hiện vấn đề gì?",
+        "answer": "Điện áp không ổn định",
+        "options": [
+          "Điện áp không ổn định",
+          "Thiếu linh kiện",
+          "Sai nhãn vận chuyển"
+        ]
+      },
+      {
+        "id": "inspection-2",
+        "question": "Có bao nhiêu máy gặp vấn đề?",
+        "answer": "Ba",
+        "options": [
+          "Ba",
+          "Năm",
+          "Mười"
+        ]
+      },
+      {
+        "id": "inspection-3",
+        "question": "Khi nào tiếp tục vận chuyển?",
+        "answer": "Sau khi kỹ sư xác nhận",
+        "options": [
+          "Sau khi kỹ sư xác nhận",
+          "Ngay sau khi dán nhãn",
+          "Trước khi kiểm tra lại"
+        ]
+      }
+    ],
+    "topic": "Tổng hợp"
+  },
+  {
+    "id": "contract",
+    "title": "Thương lượng hợp đồng",
+    "level": "Level 6 · Nâng cao",
+    "lines": [
+      "如果把交货期提前一周，成本会增加多少？",
+      "空运费用会高出两成，不过可以先发一半。",
+      "那就先空运急需的零件，其余的按原计划走海运。",
+      "可以，我今天下班前把修改后的报价发给您。"
+    ],
+    "questions": [
+      {
+        "id": "contract-1",
+        "question": "Khách muốn giao sớm bao lâu?",
+        "answer": "Một tuần",
+        "options": [
+          "Một tuần",
+          "Hai ngày",
+          "Một tháng"
+        ]
+      },
+      {
+        "id": "contract-2",
+        "question": "Linh kiện cần gấp được gửi bằng cách nào?",
+        "answer": "Hàng không",
+        "options": [
+          "Hàng không",
+          "Đường biển",
+          "Đường sắt"
+        ]
+      },
+      {
+        "id": "contract-3",
+        "question": "Hàng còn lại vận chuyển thế nào?",
+        "answer": "Đi đường biển theo kế hoạch",
+        "options": [
+          "Đi đường biển theo kế hoạch",
+          "Chờ báo giá mới rồi hủy",
+          "Gửi toàn bộ bằng máy bay"
+        ]
+      },
+      {
+        "id": "contract-4",
+        "question": "Báo giá mới được gửi khi nào?",
+        "answer": "Trước khi tan làm hôm nay",
+        "options": [
+          "Trước khi tan làm hôm nay",
+          "Sáng mai",
+          "Tuần sau"
+        ]
+      }
+    ],
+    "topic": "Tổng hợp"
+  },
+  {
+    "id": "v045-shop",
+    "title": "Mua trái cây",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Cuộc sống",
+    "lines": [
+      "苹果多少钱一斤？",
+      "五块钱一斤。",
+      "我要两斤。",
+      "好的，一共十块钱。"
+    ],
+    "translations": [
+      "Táo bao nhiêu tiền một cân?",
+      "Năm tệ một cân.",
+      "Tôi muốn hai cân.",
+      "Vâng, tổng cộng mười tệ."
+    ],
+    "questions": [
+      {
+        "id": "v045-shop-1",
+        "question": "Khách mua gì?",
+        "answer": "Táo",
+        "options": [
+          "Táo",
+          "Cam",
+          "Chuối"
+        ]
+      },
+      {
+        "id": "v045-shop-2",
+        "question": "Mua bao nhiêu?",
+        "answer": "Hai cân",
+        "options": [
+          "Hai cân",
+          "Một cân",
+          "Ba cân"
+        ]
+      },
+      {
+        "id": "v045-shop-3",
+        "question": "Trả bao nhiêu tiền?",
+        "answer": "Mười tệ",
+        "options": [
+          "Mười tệ",
+          "Năm tệ",
+          "Hai mươi tệ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v045-work_time",
+    "title": "Giờ đi làm",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Công việc",
+    "lines": [
+      "你几点上班？",
+      "我八点上班。",
+      "你怎么去公司？",
+      "我坐公交车去。"
+    ],
+    "translations": [
+      "Bạn đi làm lúc mấy giờ?",
+      "Tôi đi làm lúc tám giờ.",
+      "Bạn đến công ty bằng cách nào?",
+      "Tôi đi xe buýt."
+    ],
+    "questions": [
+      {
+        "id": "v045-work_time-1",
+        "question": "Đi làm lúc mấy giờ?",
+        "answer": "8 giờ",
+        "options": [
+          "8 giờ",
+          "7 giờ",
+          "9 giờ"
+        ]
+      },
+      {
+        "id": "v045-work_time-2",
+        "question": "Đi đâu?",
+        "answer": "Công ty",
+        "options": [
+          "Công ty",
+          "Trường học",
+          "Bệnh viện"
+        ]
+      },
+      {
+        "id": "v045-work_time-3",
+        "question": "Đi bằng gì?",
+        "answer": "Xe buýt",
+        "options": [
+          "Xe buýt",
+          "Xe đạp",
+          "Tàu hỏa"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v045-doctor",
+    "title": "Đi khám",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Cuộc sống",
+    "lines": [
+      "你哪里不舒服？",
+      "我昨天开始头疼。",
+      "今天发烧了吗？",
+      "没有，但是我很累。"
+    ],
+    "translations": [
+      "Bạn khó chịu ở đâu?",
+      "Tôi bắt đầu đau đầu từ hôm qua.",
+      "Hôm nay có sốt không?",
+      "Không, nhưng tôi rất mệt."
+    ],
+    "questions": [
+      {
+        "id": "v045-doctor-1",
+        "question": "Người bệnh bị gì?",
+        "answer": "Đau đầu",
+        "options": [
+          "Đau đầu",
+          "Đau chân",
+          "Đau răng"
+        ]
+      },
+      {
+        "id": "v045-doctor-2",
+        "question": "Bắt đầu khi nào?",
+        "answer": "Hôm qua",
+        "options": [
+          "Hôm qua",
+          "Tuần trước",
+          "Sáng mai"
+        ]
+      },
+      {
+        "id": "v045-doctor-3",
+        "question": "Hôm nay có sốt không?",
+        "answer": "Không",
+        "options": [
+          "Không",
+          "Có",
+          "Không được hỏi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v045-meeting_room",
+    "title": "Đổi phòng họp",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Công việc",
+    "lines": [
+      "下午的会几点开始？",
+      "两点半，今天在三楼。",
+      "不是二楼吗？",
+      "二楼有人，请去三楼。"
+    ],
+    "translations": [
+      "Cuộc họp chiều bắt đầu lúc mấy giờ?",
+      "Hai giờ rưỡi, hôm nay ở tầng ba.",
+      "Không phải tầng hai à?",
+      "Tầng hai có người, hãy lên tầng ba."
+    ],
+    "questions": [
+      {
+        "id": "v045-meeting_room-1",
+        "question": "Cuộc họp bắt đầu khi nào?",
+        "answer": "14 giờ 30",
+        "options": [
+          "14 giờ 30",
+          "14 giờ",
+          "15 giờ"
+        ]
+      },
+      {
+        "id": "v045-meeting_room-2",
+        "question": "Họp ở tầng nào?",
+        "answer": "Tầng ba",
+        "options": [
+          "Tầng ba",
+          "Tầng hai",
+          "Tầng một"
+        ]
+      },
+      {
+        "id": "v045-meeting_room-3",
+        "question": "Tại sao đổi phòng?",
+        "answer": "Tầng hai có người",
+        "options": [
+          "Tầng hai có người",
+          "Mất điện",
+          "Không có máy tính"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v045-travel_delay",
+    "title": "Chuyến tàu muộn",
+    "level": "Level 3 · Sơ trung cấp",
+    "topic": "Cuộc sống",
+    "lines": [
+      "火车怎么还没到？",
+      "因为下大雨，晚点了半个小时。",
+      "那我们还能赶上会议吗？",
+      "我已经给经理打电话了，他说会议推迟到十点。"
+    ],
+    "translations": [
+      "Sao tàu vẫn chưa đến?",
+      "Vì mưa lớn nên trễ nửa tiếng.",
+      "Vậy chúng ta còn kịp cuộc họp không?",
+      "Tôi đã gọi cho quản lý, anh ấy nói cuộc họp lùi đến mười giờ."
+    ],
+    "questions": [
+      {
+        "id": "v045-travel_delay-1",
+        "question": "Tàu trễ vì sao?",
+        "answer": "Mưa lớn",
+        "options": [
+          "Mưa lớn",
+          "Hỏng máy",
+          "Tắc đường"
+        ]
+      },
+      {
+        "id": "v045-travel_delay-2",
+        "question": "Trễ bao lâu?",
+        "answer": "Nửa tiếng",
+        "options": [
+          "Nửa tiếng",
+          "Một tiếng",
+          "Hai tiếng"
+        ]
+      },
+      {
+        "id": "v045-travel_delay-3",
+        "question": "Cuộc họp lùi đến mấy giờ?",
+        "answer": "10 giờ",
+        "options": [
+          "10 giờ",
+          "9 giờ",
+          "11 giờ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v045-machine_stop",
+    "title": "Máy dừng",
+    "level": "Level 3 · Sơ trung cấp",
+    "topic": "Nhà máy",
+    "lines": [
+      "这台机器为什么停了？",
+      "刚才突然断电了。",
+      "现在可以重新开机吗？",
+      "先等工程师检查，确认安全以后再开。"
+    ],
+    "translations": [
+      "Tại sao máy này dừng?",
+      "Vừa rồi đột ngột mất điện.",
+      "Bây giờ có thể khởi động lại không?",
+      "Chờ kỹ sư kiểm tra, xác nhận an toàn rồi mới mở."
+    ],
+    "questions": [
+      {
+        "id": "v045-machine_stop-1",
+        "question": "Máy dừng do đâu?",
+        "answer": "Mất điện",
+        "options": [
+          "Mất điện",
+          "Hết nguyên liệu",
+          "Đến giờ nghỉ"
+        ]
+      },
+      {
+        "id": "v045-machine_stop-2",
+        "question": "Ai cần kiểm tra?",
+        "answer": "Kỹ sư",
+        "options": [
+          "Kỹ sư",
+          "Khách hàng",
+          "Bảo vệ"
+        ]
+      },
+      {
+        "id": "v045-machine_stop-3",
+        "question": "Khi nào được mở máy?",
+        "answer": "Sau khi xác nhận an toàn",
+        "options": [
+          "Sau khi xác nhận an toàn",
+          "Ngay lập tức",
+          "Ngày mai"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v045-apartment",
+    "title": "Thuê nhà",
+    "level": "Level 4 · Trung cấp",
+    "topic": "Cuộc sống",
+    "lines": [
+      "这套房子离地铁站远吗？",
+      "走路大概十分钟，附近还有超市。",
+      "房租包括水电费吗？",
+      "不包括，但网络费已经包含在房租里。"
+    ],
+    "translations": [
+      "Căn hộ này cách ga tàu điện xa không?",
+      "Đi bộ khoảng mười phút, gần đó còn có siêu thị.",
+      "Tiền thuê bao gồm điện nước không?",
+      "Không, nhưng phí mạng đã bao gồm trong tiền thuê."
+    ],
+    "questions": [
+      {
+        "id": "v045-apartment-1",
+        "question": "Đi bộ đến ga bao lâu?",
+        "answer": "10 phút",
+        "options": [
+          "10 phút",
+          "30 phút",
+          "5 phút"
+        ]
+      },
+      {
+        "id": "v045-apartment-2",
+        "question": "Gần nhà có gì?",
+        "answer": "Siêu thị",
+        "options": [
+          "Siêu thị",
+          "Sân bay",
+          "Nhà máy"
+        ]
+      },
+      {
+        "id": "v045-apartment-3",
+        "question": "Khoản nào đã bao gồm?",
+        "answer": "Phí mạng",
+        "options": [
+          "Phí mạng",
+          "Điện nước",
+          "Tiền gửi xe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v045-quality",
+    "title": "Kiểm tra chất lượng",
+    "level": "Level 4 · Trung cấp",
+    "topic": "Nhà máy",
+    "lines": [
+      "这批产品的检验结果怎么样？",
+      "发现了五件不合格品，主要是尺寸偏差。",
+      "有没有通知生产部门？",
+      "已经通知了，他们正在调整设备参数。"
+    ],
+    "translations": [
+      "Kết quả kiểm tra lô hàng thế nào?",
+      "Phát hiện năm sản phẩm không đạt, chủ yếu lệch kích thước.",
+      "Đã báo bộ phận sản xuất chưa?",
+      "Đã báo, họ đang điều chỉnh thông số thiết bị."
+    ],
+    "questions": [
+      {
+        "id": "v045-quality-1",
+        "question": "Có bao nhiêu sản phẩm lỗi?",
+        "answer": "5",
+        "options": [
+          "5",
+          "10",
+          "2"
+        ]
+      },
+      {
+        "id": "v045-quality-2",
+        "question": "Lỗi chính là gì?",
+        "answer": "Sai lệch kích thước",
+        "options": [
+          "Sai lệch kích thước",
+          "Màu sắc",
+          "Đóng gói"
+        ]
+      },
+      {
+        "id": "v045-quality-3",
+        "question": "Sản xuất đang làm gì?",
+        "answer": "Điều chỉnh thông số",
+        "options": [
+          "Điều chỉnh thông số",
+          "Gửi hàng",
+          "Kiểm kê"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v045-report",
+    "title": "Báo cáo nguyên nhân",
+    "level": "Level 5 · Trung cao cấp",
+    "topic": "Công việc",
+    "lines": [
+      "客户要求我们今天提交故障分析报告。",
+      "目前只确认了连接异常，根本原因还在调查。",
+      "那就先提交阶段性结论，明确哪些内容尚未验证。",
+      "好的，我会在下午四点前把初稿发给您审核。"
+    ],
+    "translations": [
+      "Khách yêu cầu nộp báo cáo phân tích lỗi hôm nay.",
+      "Hiện chỉ xác nhận kết nối bất thường, nguyên nhân gốc vẫn đang điều tra.",
+      "Vậy trước hết nộp kết luận tạm thời, nêu rõ những nội dung chưa xác minh.",
+      "Vâng, tôi sẽ gửi bản nháp để anh duyệt trước 4 giờ chiều."
+    ],
+    "questions": [
+      {
+        "id": "v045-report-1",
+        "question": "Đã xác nhận điều gì?",
+        "answer": "Kết nối bất thường",
+        "options": [
+          "Kết nối bất thường",
+          "Nguyên nhân gốc",
+          "Thiết bị không thể sửa"
+        ]
+      },
+      {
+        "id": "v045-report-2",
+        "question": "Cần nộp gì trước?",
+        "answer": "Kết luận tạm thời",
+        "options": [
+          "Kết luận tạm thời",
+          "Báo cáo cuối đã xác minh",
+          "Đơn mua hàng"
+        ]
+      },
+      {
+        "id": "v045-report-3",
+        "question": "Hạn gửi bản nháp?",
+        "answer": "Trước 16 giờ",
+        "options": [
+          "Trước 16 giờ",
+          "Trước 12 giờ",
+          "Sáng mai"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v045-planning",
+    "title": "Kế hoạch giao hàng",
+    "level": "Level 5 · Trung cao cấp",
+    "topic": "Nhà máy",
+    "lines": [
+      "原材料供应延迟，可能影响本周的交货计划。",
+      "仓库现有的库存还能维持两天生产。",
+      "请优先安排紧急订单，同时联系供应商确认到货时间。",
+      "明白，我会把调整后的排产计划发给各部门。"
+    ],
+    "translations": [
+      "Nguyên liệu đến chậm, có thể ảnh hưởng kế hoạch giao hàng tuần này.",
+      "Tồn kho hiện tại đủ duy trì sản xuất hai ngày.",
+      "Hãy ưu tiên đơn gấp, đồng thời liên hệ nhà cung cấp xác nhận thời gian đến.",
+      "Tôi hiểu, tôi sẽ gửi kế hoạch sản xuất đã điều chỉnh cho các bộ phận."
+    ],
+    "questions": [
+      {
+        "id": "v045-planning-1",
+        "question": "Tồn kho đủ bao lâu?",
+        "answer": "Hai ngày",
+        "options": [
+          "Hai ngày",
+          "Một tuần",
+          "Ba giờ"
+        ]
+      },
+      {
+        "id": "v045-planning-2",
+        "question": "Đơn hàng nào được ưu tiên?",
+        "answer": "Đơn gấp",
+        "options": [
+          "Đơn gấp",
+          "Đơn mới nhất",
+          "Đơn đã hủy"
+        ]
+      },
+      {
+        "id": "v045-planning-3",
+        "question": "Cần gửi gì cho các bộ phận?",
+        "answer": "Kế hoạch sản xuất điều chỉnh",
+        "options": [
+          "Kế hoạch sản xuất điều chỉnh",
+          "Hóa đơn",
+          "Báo cáo nhân sự"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v045-negotiation",
+    "title": "Đàm phán hợp đồng",
+    "level": "Level 6 · Nâng cao",
+    "topic": "Công việc",
+    "lines": [
+      "对方提出延长付款期限，但不愿承担额外费用。",
+      "如果我们接受这个条件，现金流可能受到影响。",
+      "建议把延长的期限与采购数量挂钩，并设置明确的违约条款。",
+      "我先请财务评估，再安排下一轮谈判。"
+    ],
+    "translations": [
+      "Đối tác đề nghị kéo dài thời hạn thanh toán nhưng không muốn chịu thêm phí.",
+      "Nếu chấp nhận, dòng tiền có thể bị ảnh hưởng.",
+      "Đề nghị gắn thời hạn kéo dài với số lượng mua và quy định điều khoản vi phạm rõ ràng.",
+      "Tôi sẽ nhờ tài vụ đánh giá trước, sau đó sắp xếp vòng đàm phán tiếp."
+    ],
+    "questions": [
+      {
+        "id": "v045-negotiation-1",
+        "question": "Đối tác đề nghị gì?",
+        "answer": "Kéo dài hạn thanh toán",
+        "options": [
+          "Kéo dài hạn thanh toán",
+          "Giảm số lượng",
+          "Thanh toán ngay"
+        ]
+      },
+      {
+        "id": "v045-negotiation-2",
+        "question": "Rủi ro được nêu là gì?",
+        "answer": "Ảnh hưởng dòng tiền",
+        "options": [
+          "Ảnh hưởng dòng tiền",
+          "Thiếu nhân lực",
+          "Mất điện"
+        ]
+      },
+      {
+        "id": "v045-negotiation-3",
+        "question": "Bước tiếp theo là gì?",
+        "answer": "Nhờ tài vụ đánh giá",
+        "options": [
+          "Nhờ tài vụ đánh giá",
+          "Ký ngay",
+          "Hủy hợp đồng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v045-change_control",
+    "title": "Quản lý thay đổi",
+    "level": "Level 6 · Nâng cao",
+    "topic": "Nhà máy",
+    "lines": [
+      "新版本固件已经通过初步验证，不过尚未完成长期稳定性测试。",
+      "如果直接导入量产，出现异常时很难追溯责任。",
+      "那就先在小批量设备上试运行，保留旧版本和完整测试记录。",
+      "等风险评估获批后，我们再决定是否扩大应用范围。"
+    ],
+    "translations": [
+      "Firmware mới đã qua xác minh ban đầu nhưng chưa xong kiểm thử ổn định dài hạn.",
+      "Nếu đưa ngay vào sản xuất hàng loạt, khi xảy ra bất thường rất khó truy trách nhiệm.",
+      "Vậy thử vận hành trên lô nhỏ trước, giữ phiên bản cũ và hồ sơ kiểm thử đầy đủ.",
+      "Sau khi đánh giá rủi ro được phê duyệt, chúng ta mới quyết định mở rộng phạm vi."
+    ],
+    "questions": [
+      {
+        "id": "v045-change_control-1",
+        "question": "Kiểm thử nào chưa hoàn thành?",
+        "answer": "Ổn định dài hạn",
+        "options": [
+          "Ổn định dài hạn",
+          "Xác minh ban đầu",
+          "Kiểm tra ngoại quan"
+        ]
+      },
+      {
+        "id": "v045-change_control-2",
+        "question": "Phương án thử nghiệm là gì?",
+        "answer": "Thử trên lô nhỏ",
+        "options": [
+          "Thử trên lô nhỏ",
+          "Đưa ngay vào hàng loạt",
+          "Xóa phiên bản cũ"
+        ]
+      },
+      {
+        "id": "v045-change_control-3",
+        "question": "Khi nào quyết định mở rộng?",
+        "answer": "Sau phê duyệt đánh giá rủi ro",
+        "options": [
+          "Sau phê duyệt đánh giá rủi ro",
+          "Ngay hôm nay",
+          "Trước khi thử"
+        ]
+      }
+    ]
+  }
+]
